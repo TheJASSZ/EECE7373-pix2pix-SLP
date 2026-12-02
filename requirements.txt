@@ -1,0 +1,11 @@
+# torch and torchvision come with the environment (PyTorch >= 2.4) and are deliberately not listed.
+numpy==2.2.6
+pillow==12.1.1
+matplotlib==3.10.8
+lpips==0.1.4
+# lpips imports these at load time
+scipy==1.15.3
+tqdm==4.67.1
+# tests only (python -m pytest)
+pytest==9.0.2
+scikit-image==0.26.0
